@@ -2,6 +2,10 @@
 
 A premium React + Tailwind CSS jewelry storefront for **Rajat Jewellers**, a gold and silver jewelry brand established in 1987. The site presents modern and traditional Indian jewelry for office wear, daily wear, festivals, and weddings.
 
+<img width="2912" height="1486" alt="image" src="https://github.com/user-attachments/assets/66079c34-9050-4b82-928e-90952db0fc9f" />
+<img width="1461" height="753" alt="Screenshot 2026-05-09 at 09 16 53" src="https://github.com/user-attachments/assets/e5e64e72-127d-46ca-bbaa-e5917931c9ea" />
+
+
 ## Tech Stack
 
 - React 18
